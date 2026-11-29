@@ -1,0 +1,849 @@
+[
+ {
+  "file": "01_oil_pour/glug_bubbles_thick_01.wav",
+  "category": "01_oil_pour",
+  "duration_s": 4.2,
+  "description": "Thick bubbling glugs (3 glugs), viscous liquid feel",
+  "loopable": false
+ },
+ {
+  "file": "01_oil_pour/gurgle_liquid_pour_loop_01.wav",
+  "category": "01_oil_pour",
+  "duration_s": 12.6,
+  "description": "Continuous medium gurgle, usable as liquid glugging out of a container",
+  "loopable": true
+ },
+ {
+  "file": "01_oil_pour/pour_into_mug_01.wav",
+  "category": "01_oil_pour",
+  "duration_s": 7.55,
+  "description": "Liquid poured into a mug (pitch-down 3 st for thicker feel optional)",
+  "loopable": false
+ },
+ {
+  "file": "01_oil_pour/pour_trickle_into_water_01.wav",
+  "category": "01_oil_pour",
+  "duration_s": 6.142,
+  "description": "Thin stream of liquid pouring/trickling into water",
+  "loopable": false
+ },
+ {
+  "file": "02_ocean_calm/river_waves_lapping_loop_01.wav",
+  "category": "02_ocean_calm",
+  "duration_s": 29.0,
+  "description": "Small waves lapping a shore (river), steady, loop",
+  "loopable": true
+ },
+ {
+  "file": "02_ocean_calm/seagulls_distant_surf_loop_01.wav",
+  "category": "02_ocean_calm",
+  "duration_s": 37.3,
+  "description": "Seagulls chirping/crying with distant surf, loop",
+  "loopable": true
+ },
+ {
+  "file": "03_pirates_laugh_cheer/crowd_cheer_yell_whoop_01.wav",
+  "category": "03_pirates_laugh_cheer",
+  "duration_s": 20.0,
+  "description": "Crowd cheering, yelling and whooping (20 s, cleanest window)",
+  "loopable": false
+ },
+ {
+  "file": "03_pirates_laugh_cheer/man_laughter_01.wav",
+  "category": "03_pirates_laugh_cheer",
+  "duration_s": 8.78,
+  "description": "Man laughing heartily",
+  "loopable": false
+ },
+ {
+  "file": "03_pirates_laugh_cheer/men_group_laugh_designed_01.wav",
+  "category": "03_pirates_laugh_cheer",
+  "duration_s": 10.96,
+  "description": "DESIGNED: one recorded male laugh layered 4x at different pitches/offsets (-4,-2,0,+1 st) = rough group of men laughing",
+  "loopable": false
+ },
+ {
+  "file": "04_cloth/cloth_grab_short_03.wav",
+  "category": "04_cloth",
+  "duration_s": 0.661,
+  "description": "Short cloth handling (grab)",
+  "loopable": false
+ },
+ {
+  "file": "04_cloth/cloth_grab_swish_01.wav",
+  "category": "04_cloth",
+  "duration_s": 0.58,
+  "description": "Quick cloth swish/grab impact",
+  "loopable": false
+ },
+ {
+  "file": "04_cloth/cloth_grab_swish_02.wav",
+  "category": "04_cloth",
+  "duration_s": 0.79,
+  "description": "Cloth swish/grab, sharper",
+  "loopable": false
+ },
+ {
+  "file": "04_cloth/cloth_rustle_04.wav",
+  "category": "04_cloth",
+  "duration_s": 0.415,
+  "description": "Short cloth rustle",
+  "loopable": false
+ },
+ {
+  "file": "04_cloth/cloth_rustle_long_05.wav",
+  "category": "04_cloth",
+  "duration_s": 6.0,
+  "description": "Fabric (knit) rustling, 6 s",
+  "loopable": false
+ },
+ {
+  "file": "04_cloth/jacket_handling_rustle_06.wav",
+  "category": "04_cloth",
+  "duration_s": 6.0,
+  "description": "Jacket put on / clothing rustle",
+  "loopable": false
+ },
+ {
+  "file": "05_thunder/thunder_close_crack_01.wav",
+  "category": "05_thunder",
+  "duration_s": 15.36,
+  "description": "Close thunder, sharp crackle and rumble",
+  "loopable": false
+ },
+ {
+  "file": "05_thunder/thunder_close_crack_02.wav",
+  "category": "05_thunder",
+  "duration_s": 26.0,
+  "description": "Big lightning strike, boom and rumble",
+  "loopable": false
+ },
+ {
+  "file": "05_thunder/thunder_close_crash_03.wav",
+  "category": "05_thunder",
+  "duration_s": 19.3,
+  "description": "Loud thunder crash with distant rain",
+  "loopable": false
+ },
+ {
+  "file": "05_thunder/thunder_distant_rumble_01.wav",
+  "category": "05_thunder",
+  "duration_s": 10.74,
+  "description": "Distant rolling thunder",
+  "loopable": false
+ },
+ {
+  "file": "05_thunder/thunder_distant_rumble_02.wav",
+  "category": "05_thunder",
+  "duration_s": 27.42,
+  "description": "Distant lightning ripple and long rumble",
+  "loopable": false
+ },
+ {
+  "file": "06_hook_rope_clang/clang_hook_metal_rail_01.wav",
+  "category": "06_hook_rope_clang",
+  "duration_s": 1.64,
+  "description": "Metal porch railing hit (hook hits rail)",
+  "loopable": false
+ },
+ {
+  "file": "06_hook_rope_clang/clang_hook_metal_rail_02.wav",
+  "category": "06_hook_rope_clang",
+  "duration_s": 1.36,
+  "description": "Metal railing hit, brighter",
+  "loopable": false
+ },
+ {
+  "file": "06_hook_rope_clang/clang_metal_04.wav",
+  "category": "06_hook_rope_clang",
+  "duration_s": 2.37,
+  "description": "Metal clang, mid",
+  "loopable": false
+ },
+ {
+  "file": "06_hook_rope_clang/clang_metal_heavy_03.wav",
+  "category": "06_hook_rope_clang",
+  "duration_s": 2.84,
+  "description": "Heavy metal clang with ring-out",
+  "loopable": false
+ },
+ {
+  "file": "06_hook_rope_clang/whoosh_rope_twirl_01.wav",
+  "category": "06_hook_rope_clang",
+  "duration_s": 7.5,
+  "description": "Rope twirling swishes (grappling hook swung overhead)",
+  "loopable": false
+ },
+ {
+  "file": "06_hook_rope_clang/whoosh_rope_twirl_loop_02.wav",
+  "category": "06_hook_rope_clang",
+  "duration_s": 5.5,
+  "description": "Rope twirling, loop",
+  "loopable": true
+ },
+ {
+  "file": "07_ship_wheel/wheel_hand_crank_07.wav",
+  "category": "07_ship_wheel",
+  "duration_s": 6.0,
+  "description": "Mechanical hand crank turning (geared rotation)",
+  "loopable": false
+ },
+ {
+  "file": "07_ship_wheel/wheel_ratchet_dial_turn_05.wav",
+  "category": "07_ship_wheel",
+  "duration_s": 2.94,
+  "description": "Ratchet dial turning, burst of clicks",
+  "loopable": false
+ },
+ {
+  "file": "07_ship_wheel/wheel_ratchet_slow_clicks_06.wav",
+  "category": "07_ship_wheel",
+  "duration_s": 8.0,
+  "description": "Slow ratchet dial clicks (wheel turning slowly)",
+  "loopable": false
+ },
+ {
+  "file": "07_ship_wheel/wheel_ratchet_spin_fast_01.wav",
+  "category": "07_ship_wheel",
+  "duration_s": 5.0,
+  "description": "Rapid ratchet clicking (wrench) - ship wheel spinning fast",
+  "loopable": false
+ },
+ {
+  "file": "07_ship_wheel/wheel_spin_wood_creak_fast_04.wav",
+  "category": "07_ship_wheel",
+  "duration_s": 4.93,
+  "description": "Wood creak (tree) pitched up 5 st = rapid wooden wheel creak",
+  "loopable": false
+ },
+ {
+  "file": "07_ship_wheel/wheel_winch_squeaky_02.wav",
+  "category": "07_ship_wheel",
+  "duration_s": 10.0,
+  "description": "Squeaky mechanical winch wind-up",
+  "loopable": false
+ },
+ {
+  "file": "08_storm/rain_heavy_loop_02.wav",
+  "category": "08_storm",
+  "duration_s": 37.0,
+  "description": "Heavy rain, loop",
+  "loopable": true
+ },
+ {
+  "file": "08_storm/rain_heavy_on_wood_loop_01.wav",
+  "category": "08_storm",
+  "duration_s": 35.0,
+  "description": "Heavy rain on wood, loop",
+  "loopable": true
+ },
+ {
+  "file": "08_storm/storm_rain_wind_thunder_loop_01.wav",
+  "category": "08_storm",
+  "duration_s": 56.0,
+  "description": "Severe thunderstorm: rain, wind, thunder (60 s), loop",
+  "loopable": true
+ },
+ {
+  "file": "08_storm/surf_rough_waves_loop_01.wav",
+  "category": "08_storm",
+  "duration_s": 29.0,
+  "description": "Choppier waves on a shore (loudest section) - substitute for storm surf, loop",
+  "loopable": true
+ },
+ {
+  "file": "08_storm/wind_storm_howl_loop_01.wav",
+  "category": "08_storm",
+  "duration_s": 37.0,
+  "description": "Heavy howling, whistling wind, loop",
+  "loopable": true
+ },
+ {
+  "file": "08_storm/wind_storm_real_loop_02.wav",
+  "category": "08_storm",
+  "duration_s": 57.0,
+  "description": "Real storm wind (Storm Arwen, UK), loop",
+  "loopable": true
+ },
+ {
+  "file": "09_wood_creak/ship_wood_creak_strain_loop_01.wav",
+  "category": "09_wood_creak",
+  "duration_s": 37.0,
+  "description": "Ship timbers creaking (sound-designed from recorded wood), loop",
+  "loopable": true
+ },
+ {
+  "file": "09_wood_creak/wood_creak_door_long_03.wav",
+  "category": "09_wood_creak",
+  "duration_s": 5.857,
+  "description": "Two long wooden creaks",
+  "loopable": false
+ },
+ {
+  "file": "09_wood_creak/wood_creak_short_04.wav",
+  "category": "09_wood_creak",
+  "duration_s": 0.83,
+  "description": "Short wood creak",
+  "loopable": false
+ },
+ {
+  "file": "09_wood_creak/wood_creak_tree_02.wav",
+  "category": "09_wood_creak",
+  "duration_s": 6.55,
+  "description": "Tree/wood creaking under strain",
+  "loopable": false
+ },
+ {
+  "file": "10_swing_sword/sword_draw_01.wav",
+  "category": "10_swing_sword",
+  "duration_s": 0.446,
+  "description": "Blade drawn from sheath (short)",
+  "loopable": false
+ },
+ {
+  "file": "10_swing_sword/sword_draw_02.wav",
+  "category": "10_swing_sword",
+  "duration_s": 0.4,
+  "description": "Blade drawn, variant",
+  "loopable": false
+ },
+ {
+  "file": "10_swing_sword/sword_shing_scrape_03.wav",
+  "category": "10_swing_sword",
+  "duration_s": 0.98,
+  "description": "Sword scrape / shing",
+  "loopable": false
+ },
+ {
+  "file": "10_swing_sword/whoosh_swing_big_low_01.wav",
+  "category": "10_swing_sword",
+  "duration_s": 0.39,
+  "description": "Big low swish - rope swing pass-by",
+  "loopable": false
+ },
+ {
+  "file": "10_swing_sword/whoosh_swing_big_low_02.wav",
+  "category": "10_swing_sword",
+  "duration_s": 0.42,
+  "description": "Big low swish, variant",
+  "loopable": false
+ },
+ {
+  "file": "10_swing_sword/whoosh_swing_medium_03.wav",
+  "category": "10_swing_sword",
+  "duration_s": 0.34,
+  "description": "Medium low swish",
+  "loopable": false
+ },
+ {
+  "file": "11_wave_crash_splinter/water_impact_big_splash_01.wav",
+  "category": "11_wave_crash_splinter",
+  "duration_s": 3.047,
+  "description": "Big splash, body dives into water",
+  "loopable": false
+ },
+ {
+  "file": "11_wave_crash_splinter/water_impact_fat_splash_02.wav",
+  "category": "11_wave_crash_splinter",
+  "duration_s": 1.63,
+  "description": "Fat splash on ocean surface",
+  "loopable": false
+ },
+ {
+  "file": "11_wave_crash_splinter/water_impact_huge_designed_05.wav",
+  "category": "11_wave_crash_splinter",
+  "duration_s": 5.124,
+  "description": "DESIGNED: big splash slowed 9 semitones = massive water impact",
+  "loopable": false
+ },
+ {
+  "file": "11_wave_crash_splinter/wave_crash_beach_03.wav",
+  "category": "11_wave_crash_splinter",
+  "duration_s": 3.41,
+  "description": "Single wave breaking on a beach",
+  "loopable": false
+ },
+ {
+  "file": "11_wave_crash_splinter/wave_giant_rise_crash_designed_04.wav",
+  "category": "11_wave_crash_splinter",
+  "duration_s": 8.765,
+  "description": "DESIGNED from real recordings: beach wave slowed 1 octave (rising roar) + big splash slowed 7 st on the impact",
+  "loopable": false
+ },
+ {
+  "file": "11_wave_crash_splinter/wood_crash_ship_ram_06.wav",
+  "category": "11_wave_crash_splinter",
+  "duration_s": 6.18,
+  "description": "Wooden ship ramming: planks and masts breaking (with crew cries)",
+  "loopable": false
+ },
+ {
+  "file": "11_wave_crash_splinter/wood_splinter_break_07.wav",
+  "category": "11_wave_crash_splinter",
+  "duration_s": 0.565,
+  "description": "Wood breaking / splintering, short",
+  "loopable": false
+ },
+ {
+  "file": "11_wave_crash_splinter/wood_splinter_crack_08.wav",
+  "category": "11_wave_crash_splinter",
+  "duration_s": 0.44,
+  "description": "Wood breaking crack, short",
+  "loopable": false
+ },
+ {
+  "file": "12_galley_interior/ceramic_clink_02.wav",
+  "category": "12_galley_interior",
+  "duration_s": 0.5,
+  "description": "Ceramic clink (spoon on bowl)",
+  "loopable": false
+ },
+ {
+  "file": "12_galley_interior/fire_crackle_small_loop_02.wav",
+  "category": "12_galley_interior",
+  "duration_s": 27.0,
+  "description": "Fire crackling (use low for lamp/stove), loop",
+  "loopable": true
+ },
+ {
+  "file": "12_galley_interior/lamp_flame_burn_loop_01.wav",
+  "category": "12_galley_interior",
+  "duration_s": 4.2,
+  "description": "Gas flame burning (oil-lamp flame hiss), loop",
+  "loopable": true
+ },
+ {
+  "file": "12_galley_interior/metal_pot_lid_clank_04.wav",
+  "category": "12_galley_interior",
+  "duration_s": 1.0,
+  "description": "Big metal pot lid clank (ladle/pot hit)",
+  "loopable": false
+ },
+ {
+  "file": "12_galley_interior/room_tone_quiet_night_loop_01.wav",
+  "category": "12_galley_interior",
+  "duration_s": 27.0,
+  "description": "Quiet night air / room tone (normalised: play very low), loop",
+  "loopable": true
+ },
+ {
+  "file": "12_galley_interior/soup_pot_simmer_loop_01.wav",
+  "category": "12_galley_interior",
+  "duration_s": 24.0,
+  "description": "Large pot / cauldron, small bubbles simmering, loop",
+  "loopable": true
+ },
+ {
+  "file": "12_galley_interior/soup_pot_simmer_loop_02.wav",
+  "category": "12_galley_interior",
+  "duration_s": 8.995,
+  "description": "Pot boiling without lid (pumpkin soup), loop",
+  "loopable": true
+ },
+ {
+  "file": "12_galley_interior/spoon_clink_drop_01.wav",
+  "category": "12_galley_interior",
+  "duration_s": 0.65,
+  "description": "Small spoon drop / clink",
+  "loopable": false
+ },
+ {
+  "file": "13_blow_ripple/blow_air_soup_01.wav",
+  "category": "13_blow_ripple",
+  "duration_s": 0.75,
+  "description": "Single short blow (blowing on soup)",
+  "loopable": false
+ },
+ {
+  "file": "13_blow_ripple/blow_air_soup_02.wav",
+  "category": "13_blow_ripple",
+  "duration_s": 1.4,
+  "description": "Longer blow",
+  "loopable": false
+ },
+ {
+  "file": "13_blow_ripple/liquid_ripple_small_splash_01.wav",
+  "category": "13_blow_ripple",
+  "duration_s": 1.289,
+  "description": "Small water splash/ripple",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/magic_shimmer_windchime_02.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 4.0,
+  "description": "Small wind chimes tinkling (4 s shimmer)",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/magic_sparkle_chime_01.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 2.403,
+  "description": "Magic toy chimes ringing (sparkle reveal)",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/magic_tubular_bells_rise_03.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 8.79,
+  "description": "Tubular bells up the scale (rising reveal)",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/swish_short_08.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 0.188,
+  "description": "Very short swish",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/swish_short_stick_07.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 0.448,
+  "description": "Short swish (bamboo stick)",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/whoosh_l_huge_windy_02.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 2.436,
+  "description": "Whoosh L - huge windy swoosh",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/whoosh_m_windy_03.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 3.65,
+  "description": "Whoosh M - windy swoosh",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/whoosh_m_windy_04.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 3.74,
+  "description": "Whoosh M - windy swoosh variant",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/whoosh_s_flyby_05.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 0.754,
+  "description": "Whoosh S - short fly-by",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/whoosh_xl_slow_low_01.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 4.75,
+  "description": "Whoosh XL - slow, low (big camera move)",
+  "loopable": false
+ },
+ {
+  "file": "14_magic_whoosh/whoosh_xs_straw_in_06.wav",
+  "category": "14_magic_whoosh",
+  "duration_s": 0.793,
+  "description": "Whoosh XS - quick whoosh-in",
+  "loopable": false
+ },
+ {
+  "file": "15_crowd_panic/crowd_shouting_panic_loop_01.wav",
+  "category": "15_crowd_panic",
+  "duration_s": 25.0,
+  "description": "Crowd shouting (young voices, layer under screams), loop",
+  "loopable": true
+ },
+ {
+  "file": "15_crowd_panic/man_scream_03.wav",
+  "category": "15_crowd_panic",
+  "duration_s": 1.508,
+  "description": "Man scream",
+  "loopable": false
+ },
+ {
+  "file": "15_crowd_panic/man_scream_angry_04.wav",
+  "category": "15_crowd_panic",
+  "duration_s": 1.825,
+  "description": "Angry man scream/yell",
+  "loopable": false
+ },
+ {
+  "file": "15_crowd_panic/man_scream_falling_02.wav",
+  "category": "15_crowd_panic",
+  "duration_s": 5.92,
+  "description": "Man screams, falls into distance",
+  "loopable": false
+ },
+ {
+  "file": "15_crowd_panic/man_scream_no_01.wav",
+  "category": "15_crowd_panic",
+  "duration_s": 3.38,
+  "description": "Man screaming 'No!'",
+  "loopable": false
+ },
+ {
+  "file": "15_crowd_panic/men_panic_group_designed_05.wav",
+  "category": "15_crowd_panic",
+  "duration_s": 7.45,
+  "description": "DESIGNED montage of real recordings: crowd shouting bed + 5 male screams/yells layered (pirates panicking)",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/shotgun_fire_01.wav",
+  "category": "16_mine",
+  "duration_s": 1.58,
+  "description": "Gun firing report (comical gun take), sharp report + short tail",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/shotgun_fire_02.wav",
+  "category": "16_mine",
+  "duration_s": 1.55,
+  "description": "Second gun firing take",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/gun_cock_snap_01.wav",
+  "category": "16_mine",
+  "duration_s": 0.57,
+  "description": "Two-part metallic cock/snap (breech snapping shut)",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/gun_load_click_01.wav",
+  "category": "16_mine",
+  "duration_s": 0.45,
+  "description": "Single cartridge loading click",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/gun_load_clicks_02.wav",
+  "category": "16_mine",
+  "duration_s": 2.0,
+  "description": "Two loading clicks",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/explosion_big_01.wav",
+  "category": "16_mine",
+  "duration_s": 4.32,
+  "description": "Real close explosion, boom + rumble tail",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/explosion_cartoon_02.wav",
+  "category": "16_mine",
+  "duration_s": 6.09,
+  "description": "Tremendous cartoon explosion (designed comedic boom)",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/salt_shaker_01.wav",
+  "category": "16_mine",
+  "duration_s": 1.7,
+  "description": "Salt shaker shakes",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/hammer_rock_hit_01.wav",
+  "category": "16_mine",
+  "duration_s": 0.42,
+  "description": "Single hard hammer strike",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/hammer_hits_02.wav",
+  "category": "16_mine",
+  "duration_s": 2.0,
+  "description": "Series of hard hammer strikes (pickaxe digging)",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/stones_rubble_01.wav",
+  "category": "16_mine",
+  "duration_s": 1.16,
+  "description": "Small stones scattering / rubble falling",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/stones_rubble_02.wav",
+  "category": "16_mine",
+  "duration_s": 0.84,
+  "description": "Small stones scattering, take 2",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/jalopy_approach_stop_01.wav",
+  "category": "16_mine",
+  "duration_s": 9.51,
+  "description": "Comedic jalopy approach, sputter, stop",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/bulb_horn_honk_01.wav",
+  "category": "16_mine",
+  "duration_s": 0.49,
+  "description": "Bulb horn double honk",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/bonk_noggin_01.wav",
+  "category": "16_mine",
+  "duration_s": 0.48,
+  "description": "Cartoon hit on the head (bonk)",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/bonk_wood_02.wav",
+  "category": "16_mine",
+  "duration_s": 0.84,
+  "description": "Wood bonk hit with fall",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/sproing_01.wav",
+  "category": "16_mine",
+  "duration_s": 4.32,
+  "description": "Cartoon sproing (dizzy)",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/hand_smack_01.wav",
+  "category": "16_mine",
+  "duration_s": 0.47,
+  "description": "Hand smack / back slap",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/gulp_comedic_01.wav",
+  "category": "16_mine",
+  "duration_s": 0.63,
+  "description": "Comedic gulp",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/gulp_comedic_02.wav",
+  "category": "16_mine",
+  "duration_s": 0.69,
+  "description": "Comedic gulp, take 2",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/coins_bag_drop_01.wav",
+  "category": "16_mine",
+  "duration_s": 2.1,
+  "description": "Coins dropping and spinning (money bag)",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/coin_spin_02.wav",
+  "category": "16_mine",
+  "duration_s": 2.77,
+  "description": "Single quarter drop and spin",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/running_rocky_01.wav",
+  "category": "16_mine",
+  "duration_s": 3.1,
+  "description": "Running footsteps on a rocky road",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/zing_away_01.wav",
+  "category": "16_mine",
+  "duration_s": 2.22,
+  "description": "Whoopee whistle quick zing (zip away)",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/match_strike_01.wav",
+  "category": "16_mine",
+  "duration_s": 1.29,
+  "description": "Match strike and flare",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/fuse_sizzle_loop_01.wav",
+  "category": "16_mine",
+  "duration_s": 6.17,
+  "description": "Sparkler/fuse burning sizzle, loopable",
+  "loopable": true
+ },
+ {
+  "file": "16_mine/stick_drop_bounce_01.wav",
+  "category": "16_mine",
+  "duration_s": 0.62,
+  "description": "Stick drops and bounces on the floor (dynamite landing)",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/debris_crash_fall_01.wav",
+  "category": "16_mine",
+  "duration_s": 5.6,
+  "description": "Crash with falling debris tail",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/cave_drips_loop_01.wav",
+  "category": "16_mine",
+  "duration_s": 19.5,
+  "description": "Steady water drips (cave ambience), loopable",
+  "loopable": true
+ },
+ {
+  "file": "16_mine/crickets_evening_loop_01.wav",
+  "category": "16_mine",
+  "duration_s": 19.5,
+  "description": "Evening crickets, loopable",
+  "loopable": true
+ },
+ {
+  "file": "16_mine/wind_gusts_01.wav",
+  "category": "16_mine",
+  "duration_s": 28.68,
+  "description": "Designed wind gusts (desert)",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/bodyfall_01.wav",
+  "category": "16_mine",
+  "duration_s": 1.39,
+  "description": "Body falls on the ground",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/footsteps_rocky_01.wav",
+  "category": "16_mine",
+  "duration_s": 10.42,
+  "description": "Footsteps on a rocky surface",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/run_up_ding_01.wav",
+  "category": "16_mine",
+  "duration_s": 3.45,
+  "description": "Cartoon run-up and ding",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/slide_whistle_up_01.wav",
+  "category": "16_mine",
+  "duration_s": 0.61,
+  "description": "Slide whistle up",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/slide_whistle_down_01.wav",
+  "category": "16_mine",
+  "duration_s": 0.61,
+  "description": "Slide whistle down",
+  "loopable": false
+ },
+ {
+  "file": "16_mine/whizz_bonk_01.wav",
+  "category": "16_mine",
+  "duration_s": 1.29,
+  "description": "Whizz then bonk",
+  "loopable": false
+ }
+]
