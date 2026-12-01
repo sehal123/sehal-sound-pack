@@ -1,7 +1,7 @@
 {
   "stickman-cartoon-story-shorts": {
-    "version": "1.0.0",
-    "notes": "First release: full craft rulebook, master checklist, fast cloud mode (5 computers in parallel), one-step updates.",
-    "zip_url": "https://raw.githubusercontent.com/sehal123/sehal-sound-pack/main/skills/stickman-cartoon-story-shorts-v1.0.0.zip"
+    "version": "1.1.0",
+    "notes": "New: animal characters (cat rig with 9 eye states, superhero landing, glow, gadgets). New: 1960s spy world kit (street, cutaway building, operating room, office, money vault, spy van, taxi, radar, dossier). New rules: comedy MAGIC power beat, caption height per shot for extreme close-ups, animal faces count as faces.",
+    "zip_url": "https://raw.githubusercontent.com/sehal123/sehal-sound-pack/main/skills/stickman-cartoon-story-shorts-v1.1.0.zip"
   }
 }
