@@ -1,7 +1,7 @@
 {
   "stickman-cartoon-story-shorts": {
-    "version": "1.1.0",
-    "notes": "New: animal characters (cat rig with 9 eye states, superhero landing, glow, gadgets). New: 1960s spy world kit (street, cutaway building, operating room, office, money vault, spy van, taxi, radar, dossier). New rules: comedy MAGIC power beat, caption height per shot for extreme close-ups, animal faces count as faces.",
-    "zip_url": "https://raw.githubusercontent.com/sehal123/sehal-sound-pack/main/skills/stickman-cartoon-story-shorts-v1.1.0.zip"
+    "version": "1.8.1",
+    "notes": "Big premium update (v1.2-v1.8). New: LIGHT DIRECTING - every shot gets one lit subject, the world falls off around it, warm key vs cold world, rim light, light beams, light that answers the voice, plus a light check before render. New: 4,800+ free CC0 3D models for real sets, event shots that show what the narrator says, one colour palette with a brightness/saturation check, smoother edits (max 8 hard cuts per minute), blended expressions, real poses (sit, kneel, push, jump), textured worlds that react, time-of-day light, camera callouts on the voice, real sound effects, camera editor and music picker. Fixes: setup installs Pillow.",
+    "zip_url": "https://raw.githubusercontent.com/sehal123/sehal-sound-pack/main/skills/stickman-cartoon-story-shorts-v1.8.1.zip"
   }
 }
