@@ -1,7 +1,7 @@
 {
   "stickman-cartoon-story-shorts": {
-    "version": "1.8.1",
-    "notes": "Big premium update (v1.2-v1.8). New: LIGHT DIRECTING - every shot gets one lit subject, the world falls off around it, warm key vs cold world, rim light, light beams, light that answers the voice, plus a light check before render. New: 4,800+ free CC0 3D models for real sets, event shots that show what the narrator says, one colour palette with a brightness/saturation check, smoother edits (max 8 hard cuts per minute), blended expressions, real poses (sit, kneel, push, jump), textured worlds that react, time-of-day light, camera callouts on the voice, real sound effects, camera editor and music picker. Fixes: setup installs Pillow.",
-    "zip_url": "https://raw.githubusercontent.com/sehal123/sehal-sound-pack/main/skills/stickman-cartoon-story-shorts-v1.8.1.zip"
+    "version": "2.1.1",
+    "notes": "Your own studio repo: Claude makes YOUR OWN private GitHub repo (named after you) as the studio's memory - notes, faces, past videos, plans and light plans - pulled before every video and saved after it, so every video starts smarter. Every push is checked to go only to your own repo; your accounts, repos and cloud renders stay yours. New Midnight Bell template (flow transitions, light per shot, hooky score), the hook formula, reference study tool, Windows setup fixes, and a fix for scripts that would not start on Mac/Linux/cloud.",
+    "zip_url": "https://raw.githubusercontent.com/sehal123/sehal-sound-pack/main/skills/stickman-cartoon-story-shorts-v2.1.1.zip"
   }
 }
